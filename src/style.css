@@ -111,3 +111,5 @@ fieldset.panel legend { padding: 0 6px; font-size: 13px; font-weight: 600; }
 }
 .facts dt { color: var(--muted); }
 .facts dd { margin: 0; word-break: break-word; }
+.back { font-size: 13px; color: var(--accent); text-decoration: none; justify-self: start; }
+.back:hover { text-decoration: underline; }
