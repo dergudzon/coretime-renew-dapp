@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Robonomics Coretime Renewal</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header>
+        <h1>Coretime renewal</h1>
+        <p class="sub">Robonomics (ParaId 3388) on Polkadot Coretime chain, <code>broker.renew</code></p>
+      </header>
+
+      <section id="conn" class="row">
+        <span id="status" class="status">Connecting to Coretime chain…</span>
+      </section>
+
+      <section id="sale" class="panel" hidden>
+        <p id="verdict" class="verdict"></p>
+        <dl id="facts" class="facts"></dl>
+      </section>
+
+      <section>
+        <button id="connectBtn" type="button" disabled>Connect Polkadot.js extension</button>
+      </section>
+
+      <form id="form" hidden>
+        <label>
+          Payer account
+          <select id="account"></select>
+        </label>
+        <p class="hint" id="balances">—</p>
+
+        <fieldset id="topup" class="panel" hidden>
+          <legend>Top up from Asset Hub</legend>
+          <p class="hint" id="topupInfo"></p>
+          <label>
+            Amount, DOT (teleport Asset Hub → Coretime chain)
+            <input id="topupAmount" inputmode="decimal" autocomplete="off" placeholder="0.0" />
+          </label>
+          <p class="hint" id="topupFee"></p>
+          <button id="topupBtn" type="button" disabled>Teleport DOT</button>
+        </fieldset>
+
+        <p class="hint" id="renewInfo"></p>
+        <button id="renewBtn" type="submit" disabled>Renew</button>
+        <p class="hint"><a id="pjsLink" target="_blank" rel="noopener" hidden>Open this call in Polkadot.js Apps</a></p>
+      </form>
+
+      <pre id="log" class="log" hidden></pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
